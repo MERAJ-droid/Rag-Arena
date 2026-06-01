@@ -1,0 +1,16 @@
+google-genai>=1.0.0
+groq>=1.2.0
+sentence-transformers>=3.0.0
+faiss-cpu>=1.8.0
+pyTigerGraph>=1.0.0
+datasets>=3.0.0
+tiktoken>=0.7.0
+bert-score>=0.3.13
+huggingface-hub>=0.25.0
+streamlit>=1.38.0
+plotly>=5.22.0
+pandas>=2.2.0
+python-dotenv>=1.0.0
+requests>=2.32.0
+tqdm>=4.66.0
+numpy>=1.26.0

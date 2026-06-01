@@ -1,0 +1,59 @@
+# ── Secrets ───────────────────────────────────────────────────────────────────
+.env
+*.env
+
+# ── Internal dev notes (not for public repo) ─────────────────────────────────
+DEV_NOTES/
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── Data files (large / generated — run ingestion scripts to reproduce) ───────
+data/*.jsonl
+data/*.json
+data/*.faiss
+data/*.faiss.meta
+data/*.csv
+data/*.pkl
+
+# ── Results — all benchmark CSVs except the canonical submission result ───────
+results/*.csv
+results/*.txt
+!results/benchmark_20260601_092447.csv
+
+# ── Empty boilerplate folders ─────────────────────────────────────────────────
+configs/
+graphrag/
+notebooks/
+
+# ── Setup and debug scripts (not useful for reproducibility) ──────────────────
+setup_phase1.ps1
+verify_env.py
+scripts/check_overlap.py
+scripts/compare_all_three.py
+scripts/compare_p1_p2.py
+scripts/verify_tokens.py
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
